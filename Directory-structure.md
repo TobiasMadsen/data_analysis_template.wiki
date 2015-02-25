@@ -1,0 +1,1 @@
+Purpose of each directory
