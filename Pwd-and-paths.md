@@ -8,7 +8,7 @@ You can see the current work directory in bash by calling `pwd`. Similarly in R 
 
 The idea is that we place `workflow.py` in the top directory then all scripts will be called from the top directory and all our paths will be correct. To make this work you should never change the work directory:
 
-- **In R never call `setwd()`. In scripts avoid `cd`, if you must do so within a subshell surrounding the call with parenthesis**
+- **In R never call `setwd()`. In scripts avoid `cd`, if you must, do so within a subshell surrounding the call with parenthesis**
 
 ### R/Rstudio
 
